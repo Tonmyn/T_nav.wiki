@@ -33,6 +33,16 @@
 
 > 不要用经典 Token（权限太大）；不要把这个值写进仓库或发给任何人。
 
+## 视觉参考
+
+> 以下截图位待补充（EdgeOne 控制台操作）。
+>
+> <!-- 待补：edgeone-import.png（导入 Git 仓库） -->
+> <!-- 待补：edgeone-build.png（构建配置） -->
+> <!-- 待补：edgeone-env.png（环境变量） -->
+> <!-- 待补：edgeone-domains.png（域名与证书） -->
+> <!-- 待补：edgeone-deployments.png（部署记录） -->
+
 ## 3. 在 EdgeOne 创建项目
 
 1. 打开 <https://pages.edgeone.ai/> 或腾讯云控制台 → **EdgeOne Makers**
