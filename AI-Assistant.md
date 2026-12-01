@@ -4,6 +4,22 @@
 
 把这份文件交给 AI 助手，再提供一个只有该仓库写权限的 GitHub Token，助手就可以代为维护数据、图标与页面。
 
+## 接手 5 步（AI 上岗检查）
+
+新接手的 AI 建议先完成这五步，再动业务数据：
+
+| 步骤 | 命令 / 动作 | 目的 |
+| --- | --- | --- |
+| 1 | `git clone <仓库地址>`，切到默认分支 | 拿到代码与数据 |
+| 2 | 读 `AGENTS.md`，浏览 `data/nav.json` 与 `src/skins/` | 了解结构 |
+| 3 | `npm ci` | 安装依赖（无 Node 环境可跳过，但会失去本地验证） |
+| 4 | `npm run check:data && npm run build` | 确认基线可构建 |
+| 5 | `git commit --allow-empty -m "chore: 验证写权限" && git push` | 确认 Token 有写权限 |
+
+五步通过后即可按 `AGENTS.md` 第 12 节的常见任务开始改数据。
+
+常见失败：`401/403` 多为 Token 权限或仓库范围不对；`check:data` 报错说明数据本身有问题；`build` 失败先解决依赖或语法。
+
 ## 使用步骤
 
 1. **Fork 仓库**：在 GitHub 上 fork `Tonmyn/T_nav` 到自己的账号；
