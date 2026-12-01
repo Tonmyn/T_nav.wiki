@@ -13,6 +13,7 @@
 | **[数据维护](Data-Maintenance)** | `data/nav.json` 怎么改、字段含义、改坏了怎么回滚 |
 | **[皮肤、配色与背景](Themes-and-Background)** | 三层界面设置：皮肤（布局）/ 配色 / 明暗与背景 |
 | **[皮肤开发](Skin-Development)** | 新增一套皮肤，或把皮肤打包分享给别人 |
+| **[让 AI 助手接手](AI-Assistant)** | 用 GitHub Token 把维护工作交给 AI，含安全边界 |
 | **[常见问题](FAQ)** | 保存不生效、图标不显示、构建失败、域名 401 等 |
 
 ## 这个项目从哪来
