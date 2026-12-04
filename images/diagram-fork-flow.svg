@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="240" viewBox="0 0 980 240" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="980" height="240" fill="#ffffff"/>
+  <text x="30" y="38" font-size="20" font-weight="bold" fill="#1f2328">从 Fork 到上线：5 步</text>
+  <text x="30" y="62" font-size="13" fill="#57606a">整个过程在网页与 AI 对话中完成，不需要本地环境</text>
+
+  <g>
+    <rect x="24" y="92" width="160" height="62" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="104" y="117" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">1. Fork 仓库</text>
+    <text x="104" y="138" font-size="12" fill="#57606a" text-anchor="middle">复制到自己的账号</text>
+
+    <rect x="208" y="92" width="160" height="62" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="288" y="117" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">2. 创建 Token</text>
+    <text x="288" y="138" font-size="12" fill="#57606a" text-anchor="middle">Fine-grained，仅此仓库</text>
+
+    <rect x="392" y="92" width="160" height="62" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="472" y="117" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">3. 交给 AI</text>
+    <text x="472" y="138" font-size="12" fill="#57606a" text-anchor="middle">仓库地址 + Token</text>
+
+    <rect x="576" y="92" width="160" height="62" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="656" y="117" font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">4. AI 改仓库</text>
+    <text x="656" y="138" font-size="12" fill="#57606a" text-anchor="middle">改数据 / 图标 / 皮肤</text>
+
+    <rect x="760" y="92" width="160" height="62" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="840" y="117" font-size="14" font-weight="bold" fill="#0969da" text-anchor="middle">5. 自动构建</text>
+    <text x="840" y="138" font-size="12" fill="#57606a" text-anchor="middle">约 1–3 分钟上线</text>
+  </g>
+
+  <g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+    <line x1="186" y1="123" x2="204" y2="123"/>
+    <line x1="370" y1="123" x2="388" y2="123"/>
+    <line x1="554" y1="123" x2="572" y2="123"/>
+    <line x1="738" y1="123" x2="756" y2="123"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="196" font-size="12" fill="#57606a">提示：没有 Node 环境也能完成 1–5 步；本地验证只是可选的安全网。</text>
+  <text x="30" y="216" font-size="12" fill="#57606a">Token 只用于该仓库，用完后可在 GitHub 删除。</text>
+</svg>

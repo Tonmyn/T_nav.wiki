@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="260" viewBox="0 0 980 260" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="980" height="260" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="bold" fill="#1f2328">推送之后发生了什么</text>
+
+  <g>
+    <rect x="24" y="80" width="150" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="99" y="106" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="middle">git push</text>
+    <text x="99" y="128" font-size="12" fill="#57606a" text-anchor="middle">master 分支</text>
+
+    <rect x="206" y="80" width="160" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="286" y="106" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="middle">自动构建</text>
+    <text x="286" y="128" font-size="12" fill="#57606a" text-anchor="middle">npm ci + build</text>
+
+    <rect x="398" y="80" width="160" height="66" rx="10" fill="#ffffff" stroke="#bf8700"/>
+    <text x="478" y="106" font-size="13" font-weight="bold" fill="#9a6700" text-anchor="middle">构建结果</text>
+    <text x="478" y="128" font-size="12" fill="#57606a" text-anchor="middle">成功 / 失败</text>
+
+    <rect x="590" y="80" width="160" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="670" y="106" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="middle">发布到 CDN</text>
+    <text x="670" y="128" font-size="12" fill="#57606a" text-anchor="middle">静态资源更新</text>
+
+    <rect x="782" y="80" width="150" height="66" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+    <text x="857" y="106" font-size="13" font-weight="bold" fill="#0969da" text-anchor="middle">访问站点</text>
+    <text x="857" y="128" font-size="12" fill="#57606a" text-anchor="middle">刷新即可</text>
+
+    <rect x="398" y="176" width="160" height="56" rx="10" fill="#fff8f0" stroke="#d4a72c"/>
+    <text x="478" y="200" font-size="12" font-weight="bold" fill="#9a6700" text-anchor="middle">失败：看部署记录</text>
+    <text x="478" y="220" font-size="12" fill="#57606a" text-anchor="middle">多为 nav.json 语法错误</text>
+  </g>
+
+  <g stroke="#57606a" stroke-width="1.6" fill="none" marker-end="url(#arrow3)">
+    <line x1="176" y1="113" x2="202" y2="113"/>
+    <line x1="368" y1="113" x2="394" y2="113"/>
+    <line x1="560" y1="113" x2="586" y2="113"/>
+    <line x1="752" y1="113" x2="778" y2="113"/>
+    <line x1="478" y1="148" x2="478" y2="172"/>
+  </g>
+  <defs>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300" font-family="PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif">
+  <rect width="980" height="300" fill="#ffffff"/>
+  <text x="30" y="36" font-size="20" font-weight="bold" fill="#1f2328">图标为什么要换文件名</text>
+  <text x="30" y="60" font-size="13" fill="#57606a">/sitelogo/* 设置了 max-age=31536000, immutable：URL 不变就直接用缓存</text>
+
+  <g>
+    <rect x="28" y="86" width="440" height="150" rx="12" fill="#fff8f0" stroke="#d4a72c"/>
+    <text x="48" y="116" font-size="14" font-weight="bold" fill="#9a6700">❌ 同名覆盖</text>
+    <text x="48" y="144" font-size="12" fill="#57606a">sitelogo/icon.png → 换成新图，文件名不变</text>
+    <text x="48" y="170" font-size="12" fill="#57606a">浏览器与 CDN 命中旧缓存，仍显示旧图</text>
+    <text x="48" y="196" font-size="12" fill="#57606a">需要手动刷新 CDN 或等待缓存过期</text>
+    <text x="48" y="220" font-size="12" fill="#57606a">结果：页面看起来“没换成功”</text>
+
+    <rect x="512" y="86" width="440" height="150" rx="12" fill="#f0fff4" stroke="#2da44e"/>
+    <text x="532" y="116" font-size="14" font-weight="bold" fill="#1a7f37">✅ 换新文件名</text>
+    <text x="532" y="144" font-size="12" fill="#57606a">sitelogo/icon.png → sitelogo/icon_180.png</text>
+    <text x="532" y="170" font-size="12" fill="#57606a">URL 改变，浏览器视为全新资源</text>
+    <text x="532" y="196" font-size="12" fill="#57606a">立即请求新图，旧缓存自然淘汰</text>
+    <text x="532" y="220" font-size="12" fill="#57606a">结果：部署完成刷新即可看到</text>
+  </g>
+
+  <text x="30" y="276" font-size="12" fill="#57606a">后台「选择图片」上传会自动生成带时间戳的文件名，等价于右边这条路径。</text>
+</svg>

@@ -3,6 +3,9 @@
 个人网址导航站，部署在腾讯云 **EdgeOne Makers**（原 EdgeOne Pages）。
 分类卡片 + 多引擎搜索 + 可换皮肤与配色 + Bing 每日背景；所有链接都在一个可手改的 JSON 文件里。
 
+![从 Fork 到上线](images/diagram-fork-flow.svg)
+
+
 ![首页](images/home.png)
 
 ## 快速导航

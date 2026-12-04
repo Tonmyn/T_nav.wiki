@@ -4,6 +4,9 @@
 
 把这份文件交给 AI 助手，再提供一个只有该仓库写权限的 GitHub Token，助手就可以代为维护数据、图标与页面。
 
+![从 Fork 到上线](images/diagram-fork-flow.svg)
+
+
 ## 接手 5 步（AI 上岗检查）
 
 新接手的 AI 建议先完成这五步，再动业务数据：
