@@ -125,16 +125,8 @@
 | 现象 | 排查 |
 | --- | --- |
 | 构建失败：`check-nav-data` 报错 | 按提示的行号改 `data/nav.json`（多逗号/少引号/URL 没协议） |
-| 构建失败：Node 版本 | 确认 `edgeone.json` 的 `nodeVersion` 是 `22.11.0` |
 | 首页 404 | 输出目录必须是 `dist`（不是 `dist/` 之外的其他名字） |
 | `/admin` 保存报「服务端 GITHUB_TOKEN 未配置」 | 环境变量少了 `GITHUB_TOKEN`，或没重新部署 |
 | 保存报 401 / 无法验证 | `ADMIN_PASSWORD` 是否配置；登录是否过期 |
-| 保存成功但首页没变 | 等 1 分钟构建完成；或看 EdgeOne 部署记录是否失败 |
+| 保存成功但首页没变 | 等 1 分钟构建完成，再刷新页面 |
 | 图标不显示 | 本地图标路径对不上 `public/sitelogo/`；不写 `icon` 会自动走 favicon |
-| 默认域名打开 401 | 预览链接过期，用自定义域名或重新生成预览 |
-
-## 8. 回滚
-
-- **整站**：EdgeOne → 部署记录 → 选上一版 → 回滚
-- **数据**：GitHub → `data/nav.json` → History → 找回上一版
-- **代码**：`git revert <commit>`
