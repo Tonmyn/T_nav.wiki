@@ -25,6 +25,8 @@
 > 本项目骨架源自 [mao_nav](https://github.com/maodeyu180/mao_nav)，但首页、后台与皮肤体系已重写；
 > 跟上游更新时不要整枝合并，必要时用 `cherry-pick`。
 
+![Fork 按钮](images/github-fork.png)
+
 ## 2. 创建 GitHub Token（让后台能保存）
 
 后台保存 = 通过 GitHub API 提交一次 commit，所以需要一个**只能写这一个仓库**的 Token。
@@ -38,35 +40,40 @@
 
 > 不要用经典 Token（权限太大）；不要把这个值写进仓库或发给任何人。
 
-## 视觉参考
+![创建 Fine-grained Token](images/github-token-entry.png)
 
-> 以下截图位待补充（EdgeOne 控制台操作）。
->
-> <!-- 待补：edgeone-import.png（导入 Git 仓库） -->
-> <!-- 待补：edgeone-build.png（构建配置） -->
-> <!-- 待补：edgeone-env.png（环境变量） -->
-> <!-- 待补：edgeone-domains.png（域名与证书） -->
-> <!-- 待补：edgeone-deployments.png（部署记录） -->
+![只选择目标仓库并勾选 Contents 权限](images/github-token-perms.png)
 
 ## 3. 在 EdgeOne 创建项目
 
 1. 打开 <https://pages.edgeone.ai/> 或腾讯云控制台 → **EdgeOne Makers**
 2. 新建项目 → **导入 Git 仓库** → 授权 GitHub → 选择 fork 后的仓库
-3. 构建配置：
+
+![控制台新建项目](images/edgeone-console.png)
+
+![导入 Git 仓库](images/edgeone-import.png)
+
+3. 构建配置（下图同时包含**构建设置**与**环境变量**区域）：
 
 | 项 | 值 |
 | --- | --- |
+| 框架预设 | Vite |
+| 根目录 | `/` |
+| 生产分支 | `master`（以实际默认分支为准） |
 | 构建命令 | `npm run build` |
 | 输出目录 | `dist` |
-| 安装命令 | `npm ci`（默认即可） |
+| 安装命令 | `npm ci`（平台默认可能显示 `npm install`，不用改；仓库 `edgeone.json` 会声明 `npm ci`） |
 | Node 版本 | `22.x`（仓库里的 `edgeone.json` 已声明 22.11.0） |
 
+![构建设置与环境变量](images/edgeone-build-env.png)
+
 4. 加速区域：按域名情况选（见 §5）
-5. 点部署，等 1–3 分钟
+5. 在同一个页面下方的「环境变量」区域添加变量（见 §4），然后点「开始部署」
+6. 等待 1–3 分钟完成首次部署
 
 ## 4. 配置环境变量
 
-**项目设置 → 环境变量**，逐个添加（改完要重新部署才生效）：
+**项目设置 → 环境变量**，逐个添加（改完要重新部署才生效）。首次创建项目时，该区域就在构建配置页下方（见 §3 的截图红框）。
 
 | 变量 | 示例 | 说明 |
 | --- | --- | --- |
@@ -100,6 +107,10 @@
 > 域名托管在 Cloudflare 的**根域名**无法直接添加，用子域名（如 `nav.example.com`）。
 
 ## 6. 验收清单
+
+首次部署成功后，在「构建部署」页可以看到状态、分支与提交信息：
+
+![部署记录](images/edgeone-deployments.png)
 
 - [ ] 首页能打开，分类与链接正常显示
 - [ ] 图标正常（本地 / 网络 / favicon 兜底）
