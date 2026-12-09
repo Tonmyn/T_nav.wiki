@@ -85,12 +85,14 @@
 | `GITHUB_BRANCH` | 同上 | 服务端写回用 |
 | `GITHUB_TOKEN` | `github_pat_...` | 第 2 步生成的 Token |
 | `ADMIN_PASSWORD` | 自己定 | `/admin` 登录密码 |
+| `WEATHER_API_KEY` | `...` | 可选，天气 Key（[WeatherAPI](https://www.weatherapi.com/)），不填则不显示天气 |
 
 要点：
 
 - **带 `VITE_` 前缀的会被打进前端代码**，只能放公开信息（用户名、仓库名）；
 - **`GITHUB_TOKEN` 和 `ADMIN_PASSWORD` 绝对不能加 `VITE_` 前缀**；
 - 环境变量的值有长度上限（1000 字节），正常 Token 够用；
+- 天气 Key 只在服务端使用，不会进入前端；未配置时右上角不显示天气，属于正常；
 - 改完环境变量后，**必须重新部署一次**才生效。
 
 ## 5. 域名与备案

@@ -36,11 +36,11 @@
 
 ## 右上角没有显示天气？
 
-天气需要在后台「系统设置 → 天气 API Key」里填写 [WeatherAPI](https://www.weatherapi.com/) 的 Key：
+天气是可选的：在部署平台的环境变量里配置 `WEATHER_API_KEY`（[WeatherAPI](https://www.weatherapi.com/)），重新部署后即可显示。
 
-- 未填写：不显示，属于正常；
+- 未配置：不显示，属于正常；
 - Key 无效、额度用尽或网络不可达：自动隐藏，不影响页面；
-- Key 会随 `nav.json` 公开（仓库是公开的），建议单独申请、不要复用其他服务的 Key。
+- Key 只在边缘函数中使用，不会进入前端或 `nav.json`。
 
 ## 想加一个搜索引擎
 
