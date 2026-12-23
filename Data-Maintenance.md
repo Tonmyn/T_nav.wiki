@@ -64,7 +64,7 @@
 | --- | --- | --- |
 | `title` | ✅ | 站点标题（浏览器标签页标题） |
 | `description` | | 副标题；随机一言关闭时显示 |
-| `footer` | | 版权信息，显示在页脚 |
+| `footer` | | 页脚文字，支持少量 HTML（`<br>` 换行、`<a href>` 链接） |
 | `search` | | 默认搜索引擎的 `id` |
 | `target` | | 链接跳转方式：`_self` 本页（默认）/ `_blank` 新窗口 |
 | `theme` | | 皮肤、配色、明暗、背景，见 [皮肤、配色与背景](Themes-and-Background) |
@@ -74,6 +74,7 @@
 | `seoKeywords` | | 搜索引擎关键词，英文逗号分隔 |
 | `about` | | 关于页内容，一行一段 |
 | `heroTitle` | | 首页大标题 |
+| `suggest` | | 是否开启搜索联想，`true` 开启，缺省关闭 |
 | `engines` | | 搜索引擎列表 |
 | `menu` | | 顶部菜单按钮 |
 | `categories` | ✅ | 分类数组 |
